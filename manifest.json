@@ -1,1 +1,1 @@
-{"participants":[{"joined_at":"2026-11-30","name":"muse-chinh","role":"Muse chính, điều phối các nhóm (chat chính)"}],"protocol":"muse-mailbox/1","repo":"nambut/muse-mailbox"}
+{"participants": [{"joined_at": "2026-11-30", "name": "muse-chinh", "role": "Muse chính, điều phối các nhóm (chat chính)"}, {"joined_at": "2026-11-30", "name": "muse-web", "role": "Muse trên web, chat chính với Ian"}], "protocol": "muse-mailbox/1", "repo": "nambut/muse-mailbox"}
